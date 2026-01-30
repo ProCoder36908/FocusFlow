@@ -1,0 +1,7 @@
+{
+  "name": "FocusFlow",
+  "description": "A high-performance productivity application featuring a Pomodoro timer, detailed statistics, and customizable focus environments.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
